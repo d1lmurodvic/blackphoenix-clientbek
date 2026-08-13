@@ -1,0 +1,18 @@
+{
+  "name": "Black Phoenix",
+  "short_name": "BlackPhoenix",
+  "description": "Maxsus kiyim va himoya vositalari — спецодежда Ташкент",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F0F0F",
+  "theme_color": "#0F0F0F",
+  "icons": [
+    {
+      "src": "/clothing.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "categories": ["shopping", "business"],
+  "lang": "uz"
+}
